@@ -33,11 +33,15 @@ claude plugin install live-prototype@cronofy-live-prototype
 These add the prototype to Claude Code. The app runs only on your computer, and it only starts when you say
 **start the Cronofy prototype**.
 
-**2. Start Claude Code in a new folder:**
+**2. Start Claude Code in a new folder.** This keeps the prototype separate from your own code.
 
 ```bash
-mkdir cronofy-demo && cd cronofy-demo && claude
+mkdir cronofy-demo
+cd cronofy-demo
+claude
 ```
+
+To come back to it later, run the last two lines again.
 
 **3. Say "start the Cronofy prototype".** Claude asks what your product does,
 starts the app and gives you a link to open in your browser.
