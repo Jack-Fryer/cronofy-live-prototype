@@ -21,22 +21,26 @@ read or change other calendar events.
 You need [Claude Code](https://claude.com/claude-code), in the Claude desktop app or a terminal, and
 [Node.js](https://nodejs.org) 18 or later. The normal Claude chat can't run it.
 
-Open Claude Code in a new, empty folder and paste this:
+**Step 1. Open Claude Code in a new, empty folder.** This keeps the prototype separate from your own code.
+
+**Step 2. Set up the prototype.** Paste this into Claude Code:
 
 ```text
 Set up the Cronofy prototype from https://github.com/Jack-Fryer/cronofy-live-prototype and walk me through it.
 ```
 
-Claude downloads the prototype, starts it and gives you a link to open in your browser. It asks for your
-approval along the way. The app runs only on your computer.
+Claude downloads the prototype and asks what your product does. Approve the steps it asks about. The app
+runs only on your computer.
 
-**Connect your sandbox.** Claude and the app walk you through creating a free developer account and a
+**Step 3. Open the app.** Claude starts it and gives you a link to open in your browser.
+
+**Step 4. Connect your sandbox.** Claude and the app walk you through creating a free developer account and a
 sandbox, then copying your access token into the app. The sandbox comes with test people and calendars,
 so you don't need to connect your own.
 
 ![The setup screen, showing step 1 of 4 with an annotated screenshot of the Cronofy dashboard](docs/connect.png)
 
-**Book your first meeting.** Open **Hiring**, click **Move to interview** on a candidate, create the
+**Step 5. Book your first meeting.** Open **Hiring**, click **Move to interview** on a candidate, create the
 request and pick a time. The invite arrives in your inbox, and Claude shows you what to try next.
 
 ![The Hiring page, with three candidates ready to move to interview](docs/hiring.png)
