@@ -21,9 +21,13 @@ read or change other calendar events.
 You need [Claude Code](https://claude.com/claude-code), in the Claude desktop app or a terminal, and
 [Node.js](https://nodejs.org) 18 or later. The normal Claude chat can't run it.
 
-**Step 1. Open Claude Code in a new, empty folder.** This keeps the prototype separate from your own code.
+### Step 1: Open Claude Code in a new, empty folder
 
-**Step 2. Set up the prototype.** Paste this into Claude Code:
+This keeps the prototype separate from your own code.
+
+### Step 2: Set up the prototype
+
+Paste this into Claude Code:
 
 ```text
 Set up the Cronofy prototype from https://github.com/Jack-Fryer/cronofy-live-prototype and walk me through it.
@@ -32,20 +36,28 @@ Set up the Cronofy prototype from https://github.com/Jack-Fryer/cronofy-live-pro
 Claude downloads the prototype and asks what your product does. Approve the steps it asks about. The app
 runs only on your computer.
 
-**Step 3. Open the app.** Claude starts it and gives you a link to open in your browser.
+### Step 3: Open the app
 
-**Step 4. Connect your sandbox.** Claude and the app walk you through creating a free developer account and a
+Claude starts it and gives you a link to open in your browser.
+
+### Step 4: Connect your sandbox
+
+Claude and the app walk you through creating a free developer account and a
 sandbox, then copying your access token into the app. The sandbox comes with test people and calendars,
 so you don't need to connect your own.
 
 ![The setup screen, showing step 1 of 4 with an annotated screenshot of the Cronofy dashboard](docs/connect.png)
 
-**Step 5. Book your first meeting.** Open **Hiring**, click **Move to interview** on a candidate, create the
+### Step 5: Book your first meeting
+
+Open **Hiring**, click **Move to interview** on a candidate, create the
 request and pick a time. The invite arrives in your inbox, and Claude shows you what to try next.
 
 ![The Hiring page, with three candidates ready to move to interview](docs/hiring.png)
 
-To come back to it later, open Claude Code in the same folder and say **start the Cronofy prototype**.
+### Come back to it later
+
+Open Claude Code in the same folder and say **start the Cronofy prototype**.
 
 ## Prefer to install it as a plugin?
 
