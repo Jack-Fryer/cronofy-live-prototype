@@ -2,7 +2,7 @@
 
 Cronofy is the infrastructure that lets your product see, schedule and transcribe every conversation.
 
-This is a working prototype showing what Cronofy's infrastructure can power inside a working HR product.
+This is a working prototype showing what Cronofy's infrastructure can power inside an HR product.
 
 ![The prototype's Home page, with cards for Hiring, Performance and Absence](docs/home.png)
 
