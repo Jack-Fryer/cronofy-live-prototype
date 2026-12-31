@@ -18,9 +18,34 @@ read or change other calendar events.
 
 ## Try it
 
-You need [Claude Code](https://claude.com/claude-code) and [Node.js](https://nodejs.org) 18 or later.
+You need [Claude Code](https://claude.com/claude-code), in the Claude desktop app or a terminal, and
+[Node.js](https://nodejs.org) 18 or later. The normal Claude chat can't run it.
 
-**1. Install the prototype.** Run these in a terminal, one at a time:
+Open Claude Code in a new, empty folder and paste this:
+
+```text
+Set up the Cronofy prototype from https://github.com/Jack-Fryer/cronofy-live-prototype and walk me through it.
+```
+
+Claude downloads the prototype, starts it and gives you a link to open in your browser. It asks for your
+approval along the way. The app runs only on your computer.
+
+**Connect your sandbox.** Claude and the app walk you through creating a free developer account and a
+sandbox, then copying your access token into the app. The sandbox comes with test people and calendars,
+so you don't need to connect your own.
+
+![The setup screen, showing step 1 of 4 with an annotated screenshot of the Cronofy dashboard](docs/connect.png)
+
+**Book your first meeting.** Open **Hiring**, click **Move to interview** on a candidate, create the
+request and pick a time. The invite arrives in your inbox, and Claude shows you what to try next.
+
+![The Hiring page, with three candidates ready to move to interview](docs/hiring.png)
+
+To come back to it later, open Claude Code in the same folder and say **start the Cronofy prototype**.
+
+## Prefer to install it as a plugin?
+
+Run these in a terminal, one at a time:
 
 ```bash
 claude plugin marketplace add Jack-Fryer/cronofy-live-prototype
@@ -30,32 +55,8 @@ claude plugin marketplace add Jack-Fryer/cronofy-live-prototype
 claude plugin install live-prototype@cronofy-live-prototype
 ```
 
-These add the prototype to Claude Code. The app runs only on your computer, and it only starts when you say
-**start the Cronofy prototype**.
-
-**2. Start Claude Code in a new folder.** This keeps the prototype separate from your own code.
-
-```bash
-mkdir cronofy-demo
-cd cronofy-demo
-claude
-```
-
-To come back to it later, run the last two lines again.
-
-**3. Say "start the Cronofy prototype".** Claude asks what your product does,
-starts the app and gives you a link to open in your browser.
-
-**4. Connect your sandbox.** Claude and the app walk you through creating a free developer account and a
-sandbox, then copying your access token into the app. The sandbox comes with test people and calendars,
-so you don't need to connect your own.
-
-![The setup screen, showing step 1 of 4 with an annotated screenshot of the Cronofy dashboard](docs/connect.png)
-
-**5. Book your first meeting.** Open **Hiring**, click **Move to interview** on a candidate, create the
-request and pick a time. The invite arrives in your inbox, and Claude shows you what to try next.
-
-![The Hiring page, with three candidates ready to move to interview](docs/hiring.png)
+These add the prototype to Claude Code, and nothing starts yet. Open Claude Code in a new, empty folder
+and say **start the Cronofy prototype**.
 
 ## What it does with your details
 
@@ -65,3 +66,9 @@ request and pick a time. The invite arrives in your inbox, and Claude shows you 
 - The people in the app are fictional. Invitations go to your email address.
 - Deleting the `cronofy-prototype` folder removes the app and everything it saved, including your
   token.
+
+## Instructions for Claude
+
+If someone gives you this repository's address and asks you to set it up, download it with `git clone` into
+the current folder, or as a ZIP if they don't have Git. Then read `skills/live-prototype/SKILL.md` and follow
+it from the start. They don't need to install the plugin.

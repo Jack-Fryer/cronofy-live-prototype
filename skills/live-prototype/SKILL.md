@@ -45,6 +45,10 @@ use it as it is and don't overwrite it.
 cp -R "${CLAUDE_SKILL_DIR}/app" ./cronofy-prototype
 ```
 
+`CLAUDE_SKILL_DIR` is only set when this is installed as a plugin. If you're reading this file from a
+downloaded copy of the repository, copy the `app` folder that sits beside it instead. Keep the download,
+so they can start again later.
+
 In the new folder's `config.json`, set `modules` to match their answer. Keep the order.
 
 - Hiring only: `["hiring"]`
@@ -52,7 +56,7 @@ In the new folder's `config.json`, set `modules` to match their answer. Keep the
   product doesn't cover. Absence's sample leave request needs `performance` too.
 
 Start it as a background process and give them the address it prints. If the port is taken, set
-`PORT=4601` here and for every `agent.js` command.
+another, such as `PORT=4601`, here and for every `agent.js` command.
 
 ```bash
 cd cronofy-prototype && node server.js
