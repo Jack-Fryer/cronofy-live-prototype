@@ -1,0 +1,352 @@
+{
+ "hiring": {
+  "summary": "The candidate described leading the redesign of a payroll approval flow, starting with ten customer interviews. Approval errors fell after launch. They prefer small teams and early contact with customers. Next step: a portfolio review with the design team.",
+  "languages": [
+   {
+    "language": "en"
+   }
+  ],
+  "paragraphs": [
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Interviewer"
+    },
+    "start": 0,
+    "end": 9,
+    "sentences": [
+     {
+      "text": "Thanks for joining. Can you tell me about a project you're proud of?",
+      "start": 0,
+      "end": 9
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Candidate"
+    },
+    "start": 10,
+    "end": 34,
+    "sentences": [
+     {
+      "text": "I led the redesign of our payroll approval flow.",
+      "start": 10,
+      "end": 17
+     },
+     {
+      "text": "Managers kept approving the wrong pay run, so I started by talking to ten of them.",
+      "start": 18,
+      "end": 34
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Interviewer"
+    },
+    "start": 35,
+    "end": 39,
+    "sentences": [
+     {
+      "text": "What did you learn from those conversations?",
+      "start": 35,
+      "end": 39
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Candidate"
+    },
+    "start": 40,
+    "end": 66,
+    "sentences": [
+     {
+      "text": "They weren't reading the screen. They were checking one number against a spreadsheet.",
+      "start": 40,
+      "end": 52
+     },
+     {
+      "text": "So we put that number first and showed what had changed since last month.",
+      "start": 53,
+      "end": 66
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Interviewer"
+    },
+    "start": 67,
+    "end": 72,
+    "sentences": [
+     {
+      "text": "And what kind of team do you do your best work in?",
+      "start": 67,
+      "end": 72
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Candidate"
+    },
+    "start": 73,
+    "end": 88,
+    "sentences": [
+     {
+      "text": "A small one, where I can speak to customers in my first week.",
+      "start": 73,
+      "end": 88
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Interviewer"
+    },
+    "start": 89,
+    "end": 97,
+    "sentences": [
+     {
+      "text": "Great. The next step is a portfolio review with the design team.",
+      "start": 89,
+      "end": 97
+     }
+    ]
+   }
+  ]
+ },
+ "performance": {
+  "summary": "The employee is proudest of cutting the setup steps for new customers from nine to four. They want more practice presenting to senior leaders. Agreed next steps: present the project at the March company meeting, and find a mentor by the end of January.",
+  "languages": [
+   {
+    "language": "en"
+   }
+  ],
+  "paragraphs": [
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 0,
+    "end": 6,
+    "sentences": [
+     {
+      "text": "Let's start with the last six months. What are you proudest of?",
+      "start": 0,
+      "end": 6
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Employee"
+    },
+    "start": 7,
+    "end": 20,
+    "sentences": [
+     {
+      "text": "Getting customer setup down from nine steps to four.",
+      "start": 7,
+      "end": 13
+     },
+     {
+      "text": "Support told me they've stopped getting questions about the first screen.",
+      "start": 14,
+      "end": 20
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 21,
+    "end": 27,
+    "sentences": [
+     {
+      "text": "That made a real difference. What would you like to get better at?",
+      "start": 21,
+      "end": 27
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Employee"
+    },
+    "start": 28,
+    "end": 34,
+    "sentences": [
+     {
+      "text": "Presenting to senior leaders. I prepare too much and then rush it.",
+      "start": 28,
+      "end": 34
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 35,
+    "end": 41,
+    "sentences": [
+     {
+      "text": "How about you present this project at the March company meeting?",
+      "start": 35,
+      "end": 41
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Employee"
+    },
+    "start": 42,
+    "end": 48,
+    "sentences": [
+     {
+      "text": "I'd like that. Could I have a mentor to practice with first?",
+      "start": 42,
+      "end": 48
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 49,
+    "end": 55,
+    "sentences": [
+     {
+      "text": "Yes. I'll find you someone by the end of January.",
+      "start": 49,
+      "end": 55
+     }
+    ]
+   }
+  ]
+ },
+ "absence": {
+  "summary": "The employee is ready to return and would like shorter days for the first two weeks. The manager will move the Monday handover to the afternoon. They'll check in again after two weeks.",
+  "languages": [
+   {
+    "language": "en"
+   }
+  ],
+  "paragraphs": [
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 0,
+    "end": 6,
+    "sentences": [
+     {
+      "text": "Welcome back. How are you feeling about starting again?",
+      "start": 0,
+      "end": 6
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Employee"
+    },
+    "start": 7,
+    "end": 13,
+    "sentences": [
+     {
+      "text": "Ready, but I'd like to build up to full days.",
+      "start": 7,
+      "end": 13
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 14,
+    "end": 20,
+    "sentences": [
+     {
+      "text": "That's fine. Would shorter days for the first two weeks help?",
+      "start": 14,
+      "end": 20
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Employee"
+    },
+    "start": 21,
+    "end": 27,
+    "sentences": [
+     {
+      "text": "Yes, that would be ideal. Mornings are the hardest.",
+      "start": 21,
+      "end": 27
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "A",
+     "name": "Manager"
+    },
+    "start": 28,
+    "end": 41,
+    "sentences": [
+     {
+      "text": "Then I'll move the Monday handover to the afternoon.",
+      "start": 28,
+      "end": 34
+     },
+     {
+      "text": "Let's check in again in two weeks and see how it's going.",
+      "start": 35,
+      "end": 41
+     }
+    ]
+   },
+   {
+    "speaker": {
+     "identifier": "B",
+     "name": "Employee"
+    },
+    "start": 42,
+    "end": 48,
+    "sentences": [
+     {
+      "text": "Thanks. That takes the pressure off.",
+      "start": 42,
+      "end": 48
+     }
+    ]
+   }
+  ]
+ }
+}

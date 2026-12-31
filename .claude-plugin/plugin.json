@@ -1,0 +1,6 @@
+{
+  "name": "live-prototype",
+  "version": "0.1.0",
+  "description": "Run a working HR app with Cronofy scheduling, rescheduling, agent booking and meeting transcripts.",
+  "author": { "name": "Cronofy" }
+}

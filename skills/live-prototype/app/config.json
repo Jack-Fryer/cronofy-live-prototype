@@ -1,0 +1,23 @@
+{
+  "productName": "Your HR app",
+  "accentColor": "#0866CC",
+  "modules": ["hiring", "performance", "absence"],
+  "meetings": {
+    "hiring": { "name": "First interview", "minutes": 30 },
+    "performance": { "name": "Mid-year review", "minutes": 60 },
+    "oneToOne": { "name": "One-to-one", "minutes": 30 },
+    "absence": { "name": "Return-to-work meeting", "minutes": 30 }
+  },
+  "people": [
+    { "id": "priya", "module": "hiring", "name": "Priya Shah", "role": "Senior Software Engineer", "note": "Led a front-end migration at a payments company.", "location": "Bristol, UK", "source": "LinkedIn", "appliedDaysAgo": 16 },
+    { "id": "tom", "module": "hiring", "name": "Tom Becker", "role": "Senior Software Engineer", "note": "Eight years in B2B products. Available from March.", "location": "Berlin, Germany", "source": "Careers page", "appliedDaysAgo": 12 },
+    { "id": "lena", "module": "hiring", "name": "Lena Ortiz", "role": "Senior Software Engineer", "note": "Referred by a current employee.", "location": "Madrid, Spain", "source": "Employee referral", "appliedDaysAgo": 9 },
+    { "id": "maya", "module": "performance", "name": "Maya Lindqvist", "role": "Product Manager", "note": "Leading the new customer onboarding project.", "team": "Product", "location": "Dublin, Ireland", "oneToOne": { "day": 1, "time": "10:00" } },
+    { "id": "daniel", "module": "performance", "name": "Daniel Osei", "role": "Software Engineer", "note": "Moved into a team lead role this year.", "team": "Engineering", "location": "Leeds, UK", "oneToOne": { "day": 4, "time": "14:00" } },
+    { "id": "aisha", "module": "performance", "name": "Aisha Rahman", "role": "Customer Success Manager", "note": "First review since joining.", "team": "Customer Success", "location": "London, UK", "oneToOne": { "day": 3, "time": "11:30" } },
+    { "id": "sam", "module": "absence", "name": "Sam Whitlock", "role": "Support Specialist", "note": "Back from two weeks of leave.", "team": "Support", "location": "Glasgow, UK" },
+    { "id": "nina", "module": "absence", "name": "Nina Kowalski", "role": "Data Analyst", "note": "Returning from parental leave.", "team": "Data", "location": "Warsaw, Poland" }
+  ],
+  "leaveRequest": { "person": "maya", "type": "Vacation", "week": 1, "from": 2, "to": 4 },
+  "leaveBooked": [{ "person": "daniel", "type": "Vacation", "week": 1, "from": 0, "to": 1 }]
+}

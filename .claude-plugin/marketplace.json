@@ -1,0 +1,14 @@
+{
+  "name": "cronofy-live-prototype",
+  "description": "A working Cronofy prototype you can run in Claude Code.",
+  "owner": {
+    "name": "Cronofy"
+  },
+  "plugins": [
+    {
+      "name": "live-prototype",
+      "source": "./",
+      "description": "Run a working HR app with Cronofy scheduling, rescheduling, agent booking and meeting transcripts."
+    }
+  ]
+}
