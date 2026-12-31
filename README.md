@@ -48,8 +48,10 @@ so you don't need to connect your own.
 
 ![The setup screen, showing step 1 of 4 with an annotated screenshot of the Cronofy dashboard](docs/connect.png)
 
-**5. Book your first meeting.** Open **Hiring**, choose a candidate and pick a time. The invite arrives in
-your inbox, and Claude shows you what to try next.
+**5. Book your first meeting.** Open **Hiring**, click **Move to interview** on a candidate, create the
+request and pick a time. The invite arrives in your inbox, and Claude shows you what to try next.
+
+![The Hiring page, with three candidates ready to move to interview](docs/hiring.png)
 
 ## What it does with your details
 
