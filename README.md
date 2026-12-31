@@ -21,6 +21,8 @@ read or change other calendar events.
 You need [Claude Code](https://claude.com/claude-code), in the Claude desktop app or a terminal, and
 [Node.js](https://nodejs.org) 18 or later. The normal Claude chat can't run it.
 
+Once you have both, setup takes no longer than five minutes.
+
 ### Step 1: Open Claude Code in a new, empty folder
 
 This keeps the prototype separate from your own code.
